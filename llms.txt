@@ -1,0 +1,116 @@
+# Newey Guides
+
+> Product instructions for captions, translation, meeting audio, notes and settings.
+
+## Languages
+
+- [English](https://docs.newey.ai/en/)
+- [Bahasa Indonesia](https://docs.newey.ai/id/)
+- [Bahasa Melayu](https://docs.newey.ai/ms/)
+- [Čeština](https://docs.newey.ai/cs/)
+- [Dansk](https://docs.newey.ai/da/)
+- [Deutsch](https://docs.newey.ai/de/)
+- [Español](https://docs.newey.ai/es/)
+- [Français](https://docs.newey.ai/fr/)
+- [Italiano](https://docs.newey.ai/it/)
+- [Nederlands](https://docs.newey.ai/nl/)
+- [Polski](https://docs.newey.ai/pl/)
+- [Português](https://docs.newey.ai/pt/)
+- [Română](https://docs.newey.ai/ro/)
+- [Svenska](https://docs.newey.ai/sv/)
+- [Tagalog](https://docs.newey.ai/tl/)
+- [Tiếng Việt](https://docs.newey.ai/vi/)
+- [Türkçe](https://docs.newey.ai/tr/)
+- [Ελληνικά](https://docs.newey.ai/el/)
+- [Русский](https://docs.newey.ai/ru/)
+- [Українська](https://docs.newey.ai/uk/)
+- [العربية](https://docs.newey.ai/ar/)
+- [मराठी](https://docs.newey.ai/mr/)
+- [हिन्दी](https://docs.newey.ai/hi/)
+- [বাংলা](https://docs.newey.ai/bn/)
+- [தமிழ்](https://docs.newey.ai/ta/)
+- [తెలుగు](https://docs.newey.ai/te/)
+- [ไทย](https://docs.newey.ai/th/)
+- [中文](https://docs.newey.ai/zh/)
+- [日本語](https://docs.newey.ai/ja/)
+- [한국어](https://docs.newey.ai/ko/)
+
+## Newey Web
+
+- [Newey Web](https://docs.newey.ai/en/web/overview/): Set up captions and glossaries, run an event or interpreted meeting, and work with transcripts and agents.
+- [How are you using Newey?](https://docs.newey.ai/en/): Choose a platform to find the feature you want to use.
+- [Your first session](https://docs.newey.ai/en/web/first-session/): Choose the sound source and languages, then check that your first sentence appears as a caption.
+- [Choose microphone or tab audio](https://docs.newey.ai/en/web/audio/): Your session and audio choices determine what Newey listens to. You can choose where captions appear separately.
+- [Pick how captions show](https://docs.newey.ai/en/web/displays/): Open the Caption display card to choose where captions appear. You can open more than one display during a session.
+- [Change caption size and original text](https://docs.newey.ai/en/web/caption-style/): Adjust when text appears, how many lines remain visible, and whether to show the original language.
+- [Pause captions and resume a session](https://docs.newey.ai/en/web/live-controls/): Once captions are flowing you rarely need to touch anything, but when you do, nothing here restarts the session.
+- [Create subtitles for a video](https://docs.newey.ai/en/web/video-subtitles/): Save a video with captions already visible, or keep a separate timed subtitle file for a player or editor.
+- [Show captions over slides](https://docs.newey.ai/en/web/overlay-window/): Position a browser caption window over slides and keep it visible when the slideshow goes fullscreen.
+- [Show captions on the current tab](https://docs.newey.ai/en/web/tab-overlay/): Run the session in the web console and display its captions over another tab in the same browser window.
+- [Prepare captions for an event](https://docs.newey.ai/en/web/event-captions/): Prepare the presenter’s display, the venue screen, and captions on attendees’ phones before opening the doors.
+- [Schedule an event and get its QR code](https://docs.newey.ai/en/web/schedule/): Reserve the link before printing the programme. The audience can use that same code on the day of the event.
+- [Share captions with attendees](https://docs.newey.ai/en/web/share/): Turn on sharing and your audience follows the live captions on their own phones through a QR code, each viewer in the language they choose. Nobody needs an app or a sign-in.
+- [Stream captions to OBS or vMix](https://docs.newey.ai/en/web/streaming/): Connect a dedicated caption URL to a browser source in your broadcast scene.
+- [Share captions in a browser meeting](https://docs.newey.ai/en/web/meeting-interpretation/): Follow your speech in the other person’s language and their replies in yours using a split caption view.
+- [Let participants hear my translation](https://docs.newey.ai/en/web/meeting-audio/): Send interpreted speech in place of your microphone audio to a Google Meet, Teams, or Zoom web call.
+- [Save meeting minutes](https://docs.newey.ai/en/web/meeting-minutes/): Capture both sides of a conversation, then review the transcript and meeting notes.
+- [Play interpretation in the room](https://docs.newey.ai/en/web/voice-playback/): Play interpretation for people in the room or preview the voice and output through headphones.
+- [Create a reusable glossary](https://docs.newey.ai/en/web/glossary-sets/): Keep everyday terminology separate from speaker names and terms specific to one event.
+- [Build an AI glossary draft from reference materials](https://docs.newey.ai/en/web/glossary-builder/): Extract names and terms from slides or an event program and save them in a glossary for your next session.
+- [Apply a glossary to a session](https://docs.newey.ai/en/web/glossary/): Prepare recurring names before a talk, then correct misheard words while the session is running.
+- [Transcribe live speech from a microphone](https://docs.newey.ai/en/web/dictation/): Speak directly into the microphone, then export the finished transcript from history.
+- [Transcribe a recording](https://docs.newey.ai/en/web/recordings/): Choose the output first. A transcript keeps the words that were spoken, a translation adds another language, and a note summarises the recording.
+- [Open and download a transcript](https://docs.newey.ai/en/web/history/): Finished sessions are saved to your history with a transcript and an AI-generated title, so you can come back to any talk later, and turn it into a summary with AI notes.
+- [Create AI notes from a transcript](https://docs.newey.ai/en/web/notes/): Open a saved session to turn its transcript into a summary, minutes or another note format.
+- [Connect an agent with Newey sign-in](https://docs.newey.ai/en/web/agent-connections/): Use a connected assistant to transcribe an attachment with the permissions you grant.
+- [Choose which records an agent can access](https://docs.newey.ai/en/web/agent-permissions/): Choose which records and operations to allow, and revoke access when the work is done.
+- [Sign in with a passkey](https://docs.newey.ai/en/web/passkeys/): Register a passkey to sign in with your device authentication.
+- [Start a private session](https://docs.newey.ai/en/web/private-session/): Choose how a sensitive session ends and check which features are available before you start.
+- [Encrypt transcripts and unlock them on another device](https://docs.newey.ai/en/web/encryption/): Encrypt stored transcript text on your device and use the recovery phrase to read it on another device.
+- [Create a file transcription API key](https://docs.newey.ai/en/web/transcription-api-key/): Create or revoke a key that lets an external tool transcribe files.
+- [Download your account data](https://docs.newey.ai/en/web/export-data/): Download account information, usage and saved session records as JSON.
+- [Delete your account](https://docs.newey.ai/en/web/delete-account/): Review your records and subscriptions before deleting the account.
+- [Change the interface language](https://docs.newey.ai/en/web/account-settings/): Choose the language of the web console menus and instructions.
+- [Set account language and region](https://docs.newey.ai/en/web/region/): Update the language and country or region saved in your account.
+- [Change your display name](https://docs.newey.ai/en/web/display-name/): Set the publisher name shown when you publish a glossary.
+- [Choose light or dark appearance](https://docs.newey.ai/en/web/theme/): Use light mode, dark mode or the device setting in the console.
+- [Create notes automatically after a session](https://docs.newey.ai/en/web/automatic-notes/): Generate a one-page summary for saved sessions on this device.
+- [Use your own API key for AI notes](https://docs.newey.ai/en/web/note-api-key/): On Plus or higher, send AI note requests to your provider account.
+- [Check remaining usage](https://docs.newey.ai/en/web/usage-and-billing/): See how much you have used in this period and when your allowance resets.
+- [Download a billing receipt](https://docs.newey.ai/en/web/receipts/): Find invoices and receipts for subscriptions purchased on the web.
+- [Frequently asked questions](https://docs.newey.ai/en/web/troubleshooting/): Check audio sources, microphone permissions and screen sharing when captions are missing.
+- [Check browser support](https://docs.newey.ai/en/web/browser-support/): Check which caption windows and fullscreen displays are available on your device.
+
+## Browser Extension
+
+- [Browser Extension](https://docs.newey.ai/en/extension/overview/): Translate a page, use Rewrite on a selection, overlay captions on a tab, or send interpreted audio into a call.
+- [Install the extension and connect your first tab](https://docs.newey.ai/en/extension/install/): Install Newey in the browser that plays the video or hosts the call. Use the same account as the console to find saved sessions.
+- [Caption a video tab](https://docs.newey.ai/en/extension/video/): If you can hear the video through headphones, capture its playback directly in Chrome.
+- [Move captions on a tab](https://docs.newey.ai/en/extension/caption-layout/): A short video, a long webinar and a page of slides leave different amounts of space for captions.
+- [Translate a page with Newey Bar](https://docs.newey.ai/en/extension/newey-bar/): Switch between the original and translated page from the floating Newey Bar, or start captions on supported video sites.
+- [Set translation rules for a website](https://docs.newey.ai/en/extension/site-rules/): Automatically translate the sites you read often and hide translation suggestions where you do not need them.
+- [Read a page alongside its translation](https://docs.newey.ai/en/extension/read/): Keep the source text visible when you need to check a term, a name or a quotation.
+- [Choose a page translation engine](https://docs.newey.ai/en/extension/engines/): Use the built-in engine for on-device translation, Newey AI for page context, or your own provider and billing account.
+- [Translate or edit a selection with Rewrite](https://docs.newey.ai/en/extension/rewrite/): Select a passage to translate, polish a sentence you are writing, or draft a reply.
+- [Start interpretation in a meeting tab](https://docs.newey.ai/en/extension/meeting/): Decide what you want the other participants to hear before you join the call. You can follow translated captions while continuing to send your own voice.
+- [Choose what callers hear](https://docs.newey.ai/en/extension/meeting-audio/): Choose the outgoing audio in the extension popup and test it with someone in the call.
+- [Use a glossary for video captions](https://docs.newey.ai/en/extension/terminology/): Give the recogniser a little context before starting captions for a specialist talk.
+
+## Desktop App
+
+- [Desktop App](https://docs.newey.ai/en/desktop/overview/): Caption a talk or keep subtitles above your slides.
+- [Start captions from the Mac menu bar](https://docs.newey.ai/en/desktop/menu-bar/): For a talk in the room, the Mac microphone is enough. For a video playing on the Mac, change the input before starting.
+- [Show captions over a Mac presentation](https://docs.newey.ai/en/desktop/presentation/): With a projector connected, position the overlay on the screen your audience can see.
+- [Change caption size on Mac](https://docs.newey.ai/en/desktop/readability/): Open the Mac console alongside a representative slide. Read one sentence at presentation size before switching to fullscreen.
+- [Recover a silent or missing Mac overlay](https://docs.newey.ai/en/desktop/troubleshoot/): Separate audio capture from display placement. Start with one spoken sentence so you can tell which part is working.
+
+## Mobile App
+
+- [Mobile App](https://docs.newey.ai/en/mobile/overview/): Caption a conversation, listen to device audio or translate a photo.
+- [Caption someone speaking nearby](https://docs.newey.ai/en/mobile/nearby/): Place your phone where it can hear the speaker. You can read the translation on the same screen.
+- [Keep captions over another mobile app](https://docs.newey.ai/en/mobile/device-audio/): Use device audio and floating captions to follow a video while its app is open.
+- [Translate text from a photo](https://docs.newey.ai/en/mobile/photo/): Use a screenshot or photograph when the words you need are part of an image.
+- [Interpret a face-to-face conversation](https://docs.newey.ai/en/mobile/conversation/): For two people who speak different languages, use the conversation screen so each person can read the other side.
+- [Dictate a short phrase for translation](https://docs.newey.ai/en/mobile/voice-input/): Use voice input when you want to check the words before translating, for example a name or address.
+- [Create notes from a saved conversation](https://docs.newey.ai/en/mobile/saved-notes/): Choose minutes to review meeting decisions or a one-page summary to revisit a class.
+- [Save translations to your phrasebook](https://docs.newey.ai/en/mobile/phrasebook/): Save a phrase you expect to use again, such as directions or a question for a follow-up meeting.
